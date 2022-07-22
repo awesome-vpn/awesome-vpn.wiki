@@ -8,10 +8,10 @@
 
 中立，开放，尊重，不墨守成规。
 
-# 首页
+### 首页
 
 - [Home](https://github.com/awesome-vpn/awesome-vpn/wiki/%5BSimplified-Chinese%5D-Home)
 
-# 开源项目
+### 开源项目
 
 - [开源客户端](https://github.com/awesome-vpn/awesome-vpn/wiki/Opensource-clients)
