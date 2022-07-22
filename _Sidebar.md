@@ -1,4 +1,4 @@
-# Basics
+# Home
 
 - [Home](https://github.com/awesome-vpn/awesome-vpn/wiki)
 
