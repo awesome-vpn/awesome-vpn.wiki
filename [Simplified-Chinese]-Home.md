@@ -15,3 +15,9 @@
 ### 开源项目
 
 - [开源客户端](https://github.com/awesome-vpn/awesome-vpn/wiki/Opensource-clients)
+
+### 一键翻墙
+
+- [一键免费客户端](https://github.com/awesome-vpn/awesome-vpn/wiki/%E5%85%8D%E8%B4%B9%E4%B8%80%E9%94%AE%E7%BF%BB%E5%A2%99%E5%AE%A2%E6%88%B7%E7%AB%AF)
+
+
