@@ -10,6 +10,6 @@ Neutral, open, respectful and no firm rules .
 
 ### Open source projects
 
-#### [核心库](Cores)
-#### [开源客户端](Clients)
-#### [开源路由器项目](Routers)
+#### [Cores](Cores)
+#### [Clients](Clients)
+#### [Routers](Routers)
