@@ -1,6 +1,6 @@
 Welcome to the awesome-VPN Public Knowledge Base WIKI
 
-This is a community maintained common knowledge base.  It aims to refine a VPN that is truly free to use.
+This is a community maintained common knowledge base.  It aims to refine VPNs that is truly free to use.
 
 ## How to contribute
 
