@@ -4,7 +4,7 @@
 | [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG)         | ×       | ×   | ×       | √   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
 | [shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) | √       | ×   | ×       | ×   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
 | [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | ×       | ×   | √       | ×   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
-| [SagerNet](https://github.com/SagerNet/SagerNet)                          | √       | ×   | ×       | ×   | ×     | [xray](Cores#xray)               | √           |
+| [SagerNet](https://github.com/SagerNet/SagerNet)                          | √       | ×   | ×       | ×   | ×     | [sagernet](Cores#v2ray-sagernet) | √           |
 | [v2rayNG](https://github.com/2dust/v2rayNG)                               | √       | ×   | ×       | ×   | ×     | [xray](Cores#xray)               | √           |
 | [v2rayN](https://github.com/2dust/v2rayN)                                 | ×       | ×   | √       | ×   | ×     | [xray](Cores#xray)               | √           |
 | [V2RayXS](https://github.com/tzmax/V2RayXS)                               | ×       | ×   | ×       | √   | ×     | [xray](Cores#xray)               | √           |
