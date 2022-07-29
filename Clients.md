@@ -1,6 +1,6 @@
 | VPN/proxy                                                                 | Android | iOS | Windows | Mac | Linux | Cores                            | Open source |
 |---------------------------------------------------------------------------|---------|-----|---------|-----|-------|----------------------------------|-------------|
-| [outline](https://github.com/Jigsaw-Code/outline-client)                  | √       | √   | √       | √   | √     | [shadowsocks](Cores#shadowsocks) | √           |
+| [Outline](https://github.com/Jigsaw-Code/outline-client)                  | √       | √   | √       | √   | √     | [shadowsocks](Cores#shadowsocks) | √           |
 | [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG)         | ×       | ×   | ×       | √   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
 | [shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) | √       | ×   | ×       | ×   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
 | [shadowsocks-windows](https://github.com/shadowsocks/shadowsocks-windows) | ×       | ×   | √       | ×   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
