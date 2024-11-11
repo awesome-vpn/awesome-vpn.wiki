@@ -1,5 +1,6 @@
 | VPN/proxy                                                                 | Android | iOS | Windows | Mac | Linux | Cores                            | Open source |
 |---------------------------------------------------------------------------|---------|-----|---------|-----|-------|----------------------------------|-------------|
+| [hiddify](https://github.com/hiddify/hiddify-app)                  | √       | √   | √       | √   | √     | [Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH] | √           |
 | [Outline](https://github.com/Jigsaw-Code/outline-client)                  | √       | √   | √       | √   | √     | [shadowsocks](Cores#shadowsocks) | √           |
 | [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG)         | ×       | ×   | ×       | √   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
 | [shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android) | √       | ×   | ×       | ×   | ×     | [shadowsocks](Cores#shadowsocks) | √           |
@@ -16,4 +17,4 @@
 | [V2rayU](https://github.com/yanue/V2rayU)                                 | ×       | ×   | ×       | √   | ×     | [v2ray](Cores#v2ray)             | √           |
 | [V2RayX](https://github.com/Cenmrev/V2RayX)                               | ×       | ×   | ×       | √   | ×     | [v2ray](Cores#v2ray)             | √           |
 | [Qv2ray](https://github.com/Qv2ray/Qv2ray)                                | ×       | ×   | √       | √   | √     | [v2ray](Cores#v2ray)             | √           |
-| [SoftEtherVPN](https://github.com/SoftEtherVPN/SoftEtherVPN)              | ×       | ×   | √       | √   | √     |                                  | √           |
+
