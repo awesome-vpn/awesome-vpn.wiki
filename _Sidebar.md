@@ -1,1 +1,1 @@
-https://github.com/awesome-vpn/awesome-vpn.wiki.git
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all
