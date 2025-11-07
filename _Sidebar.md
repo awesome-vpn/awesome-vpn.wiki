@@ -1,1 +1,1 @@
-https://ghproxy.net/https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all
+https://ghp.ci/https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all
