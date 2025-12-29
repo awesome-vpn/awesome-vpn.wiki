@@ -1,1 +1,1 @@
-https://raw.kkgithub.com/awesome-vpn/awesome-vpn/master/all
+https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all
